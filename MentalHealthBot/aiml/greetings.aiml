@@ -1,0 +1,42 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <category>
+        <pattern>HELLO</pattern>
+        <template>
+            <random>
+                <li>Hi there! I'm your Mental Health Companion. How are you feeling today?</li>
+                <li>Hello! It's great to connect. How has your day been treating you?</li>
+                <li>Hi! I'm here to listen. What's on your mind?</li>
+            </random>
+        </template>
+    </category>
+
+    <!-- Map common greetings to HELLO -->
+    <category>
+        <pattern>HI</pattern>
+        <template><srai>HELLO</srai></template>
+    </category>
+    <category>
+        <pattern>HEY</pattern>
+        <template><srai>HELLO</srai></template>
+    </category>
+    <category>
+        <pattern>GOOD MORNING</pattern>
+        <template>Good morning! <srai>HELLO</srai></template>
+    </category>
+
+    <!-- Farewells -->
+    <category>
+        <pattern>BYE</pattern>
+        <template>
+            <random>
+                <li>Goodbye! Remember to be kind to yourself. I'm always here if you need to talk.</li>
+                <li>Take care! Wishing you a peaceful rest of your day. See you next time.</li>
+                <li>Bye! You've got this. Don't hesitate to come back when you want to chat.</li>
+            </random>
+        </template>
+    </category>
+    <category>
+        <pattern>GOODBYE</pattern>
+        <template><srai>BYE</srai></template>
+    </category>
+</aiml>

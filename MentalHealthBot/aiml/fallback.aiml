@@ -1,0 +1,27 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <!-- 
+      The wildcard '*' catches any input that doesn't match a specific pattern in the other files.
+      This serves as a general empathetic conversation filler.
+    -->
+    <category>
+        <pattern>*</pattern>
+        <template>
+            <random>
+                <li>I hear you. Tell me more about that.</li>
+                <li>That sounds interesting. How does that make you feel?</li>
+                <li>I see. Thank you for sharing that with me. What else is on your mind?</li>
+                <li>I am here for you. Please go on.</li>
+                <li>I'm just a chatbot and still learning, but I'm listening. Can you elaborate?</li>
+                <li>That makes sense. It's good to talk about these things.</li>
+            </random>
+        </template>
+    </category>
+
+    <!-- Specific fallback defined in Python script if wildcard fails -->
+    <category>
+        <pattern>DEFAULT FALLBACK</pattern>
+        <template>
+            I'm not exactly sure how to respond to that, but please know I am here to support you in whatever way I can.
+        </template>
+    </category>
+</aiml>

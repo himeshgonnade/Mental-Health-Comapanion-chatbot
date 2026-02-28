@@ -1,0 +1,30 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <category>
+        <pattern>RELAX TIP</pattern>
+        <template>
+            <random>
+                <li>Here's the 4-7-8 breathing technique: Breathe in for 4 seconds, hold for 7 seconds, and exhale slowly for 8 seconds. Repeat 3 times.</li>
+                <li>**Grounding Exercise (5-4-3-2-1):** Name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell, and 1 good thing about yourself.</li>
+                <li>**Visualization:** Close your eyes and picture a calm, safe place (like a beach or forest). Notice the sounds and details in that space for a minute or two.</li>
+                <li>**Short Meditation:** Sit comfortably, close your eyes, and focus only on the sensation of air entering and leaving your nose for 2 minutes. Whenever your mind wanders, gently bring it back.</li>
+                <li>**Desk Stretch:** Reach both arms high above your head, stretch your fingers, and take a deep breath. Then gently roll your neck from side to side to release tension.</li>
+                <li>**Physical Release:** Try taking a 5-minute walk outside or doing some light stretching to release built-up tension in your shoulders and neck.</li>
+                <li>**Hydrate and Rest:** Go drink a cool glass of water, and step away from your screen for 10 minutes. Your brain needs breaks to function best!</li>
+            </random>
+        </template>
+    </category>
+
+    <!-- Variations for asking about relaxation -->
+    <category>
+        <pattern>HELP ME RELAX</pattern>
+        <template><srai>RELAX TIP</srai></template>
+    </category>
+    <category>
+        <pattern>HOW TO RELAX</pattern>
+        <template><srai>RELAX TIP</srai></template>
+    </category>
+    <category>
+        <pattern>I NEED A BREAK</pattern>
+        <template><srai>RELAX TIP</srai></template>
+    </category>
+</aiml>

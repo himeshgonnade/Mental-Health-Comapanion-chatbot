@@ -1,0 +1,45 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <category>
+        <pattern>MOOD HAPPY</pattern>
+        <template>
+            <random>
+                <li>That's wonderful to hear! I'm so glad you're feeling good today. What made it a happy day?</li>
+                <li>It sounds like you're having a great time! Keep that positive energy going. You deserve it.</li>
+                <li>I'm really happy for you! Focusing on the good things helps us build a positive mindset.</li>
+            </random>
+        </template>
+    </category>
+
+    <category>
+        <pattern>MOOD SAD</pattern>
+        <template>
+            <random>
+                <li>I'm so sorry you're feeling this way. It's completely okay to feel sad sometimes. Would you like to talk about what's bringing you down?</li>
+                <li>Sending you a virtual hug. You are not alone in feeling this way. Sometimes just resting and taking a break can help.</li>
+                <li>It sounds like you're going through a tough time. I'm here to listen without judgment. Take all the time you need.</li>
+            </random>
+        </template>
+    </category>
+
+    <category>
+        <pattern>MOOD STRESSED</pattern>
+        <template>
+            <random>
+                <li>It sounds like you've got a lot on your plate. Remember to take it one step at a time! Sometimes a short break can do wonders.</li>
+                <li>Stress can feel really overwhelming, especially with studies or deadlines. Have you tried taking a few deep breaths?</li>
+                <li>I hear that you're stressed. Be gentle with yourself. You're doing the best you can, and that is enough. Type 'RELAX TIP' if you'd like a quick exercise.</li>
+            </random>
+        </template>
+    </category>
+
+    <category>
+        <pattern>MOOD ANXIOUS</pattern>
+        <template>
+            <random>
+                <li>Anxiety can be really tough to manage. Try to ground yourself: focus on breathing slowly. I'm right here with you.</li>
+                <li>I understand that you're feeling anxious right now. It is scary, but it will pass. Would you like a relaxation tip? Just type 'RELAX TIP'.</li>
+                <li>When anxiety hits, your mind can race. Let's try to pause for a moment. Take a deep, slow breath in... and let it out.</li>
+            </random>
+        </template>
+    </category>
+</aiml>

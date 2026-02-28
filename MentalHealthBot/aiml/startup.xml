@@ -1,0 +1,13 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <category>
+        <pattern>LOAD AIML B</pattern>
+        <template>
+            <!-- Load all other AIML files in the aiml directory -->
+            <learn>aiml/greetings.aiml</learn>
+            <learn>aiml/moods.aiml</learn>
+            <learn>aiml/relaxation.aiml</learn>
+            <learn>aiml/faq.aiml</learn>
+            <learn>aiml/fallback.aiml</learn>
+        </template>
+    </category>
+</aiml>

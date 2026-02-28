@@ -1,0 +1,53 @@
+<aiml version="1.0.1" encoding="UTF-8">
+    <!-- Study Tips -->
+    <category>
+        <pattern>STUDY TIPS</pattern>
+        <template>
+            <random>
+                <li>Have you tried the Pomodoro Technique? Study for 25 minutes, then take a 5-minute break. It helps keep your brain fresh!</li>
+                <li>Make sure to break your tasks into smaller, manageable chunks. Trying to learn everything at once can be overwhelming.</li>
+                <li>Active recall is great for studying! Try flashcards or explaining the concept to an empty chair instead of just re-reading your notes.</li>
+            </random>
+        </template>
+    </category>
+
+    <category>
+        <pattern>HOW TO STUDY</pattern>
+        <template><srai>STUDY TIPS</srai></template>
+    </category>
+    
+    <category>
+        <pattern>I NEED TO STUDY</pattern>
+        <template><srai>STUDY TIPS</srai></template>
+    </category>
+
+    <!-- Time Management -->
+    <category>
+        <pattern>TIME MANAGEMENT</pattern>
+        <template>
+            Time management can be tricky. A good start is prioritizing tasks using the Eisenhower Matrix: categorize tasks by urgency and importance. Don't forget to schedule breaks!
+        </template>
+    </category>
+
+    <category>
+        <pattern>I HAVE NO TIME</pattern>
+        <template><srai>TIME MANAGEMENT</srai></template>
+    </category>
+
+    <!-- Exam Anxiety -->
+    <category>
+        <pattern>EXAM ANXIETY</pattern>
+        <template>
+            Exam anxiety is very common. Before the test, try doing deep, slow breathing. Remember that one exam does not define your worth or your future. You've prepared as best you can!
+        </template>
+    </category>
+
+    <category>
+        <pattern>SCARED FOR EXAM</pattern>
+        <template><srai>EXAM ANXIETY</srai></template>
+    </category>
+    <category>
+        <pattern>NERVOUS FOR TEST</pattern>
+        <template><srai>EXAM ANXIETY</srai></template>
+    </category>
+</aiml>

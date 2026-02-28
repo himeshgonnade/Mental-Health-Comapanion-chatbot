@@ -1,0 +1,2 @@
+textblob==0.17.1
+python-aiml==0.9.3
